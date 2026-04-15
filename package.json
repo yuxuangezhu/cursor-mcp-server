@@ -1,0 +1,23 @@
+{
+  "name": "cursor-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server for Cursor IDE - Exposes Cursor functionality via Model Context Protocol",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "mcp",
+    "cursor",
+    "model-context-protocol",
+    "ide"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@modelcontextprotocol/server": "^2.0.0-alpha.2"
+  }
+}
