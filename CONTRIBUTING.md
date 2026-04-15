@@ -78,7 +78,7 @@ This project adheres to a code of conduct. By participating, you are expected to
 
 ```bash
 # Clone your fork
-git clone https://github.com/YOUR_USERNAME/cursor-mcp-server.git
+git clone https://github.com/yuxuangezhu/cursor-mcp-server.git
 cd cursor-mcp-server
 
 # Install dependencies
@@ -325,8 +325,8 @@ cursor-mcp-server/
 ## 📞 Getting Help
 
 - 📖 [Documentation](README.md)
-- 🐛 [Issues](https://github.com/YOUR_USERNAME/cursor-mcp-server/issues)
-- 💬 [Discussions](https://github.com/YOUR_USERNAME/cursor-mcp-server/discussions)
+- 🐛 [Issues](https://github.com/yuxuangezhu/cursor-mcp-server/issues)
+- 💬 [Discussions](https://github.com/yuxuangezhu/cursor-mcp-server/discussions)
 
 ---
 

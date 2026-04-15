@@ -954,7 +954,7 @@ MIT
 如果遇到问题：
 1. 查看 [故障排除](#故障排除) 部分
 2. 运行 `node test-server.js` 检查服务器状态
-3. 查看 [GitHub Issues](https://github.com/YOUR_USERNAME/cursor-mcp-server/issues)
+3. 查看 [GitHub Issues](https://github.com/yuxuangezhu/cursor-mcp-server/issues)
 4. 联系开发者
 
 ---

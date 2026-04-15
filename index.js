@@ -3,6 +3,9 @@
 /**
  * Cursor MCP Server - Simplified Version
  *
+ * @author yuxuan
+ * @license MIT
+ *
  * Direct MCP JSON-RPC implementation without heavy SDK dependencies
  */
 

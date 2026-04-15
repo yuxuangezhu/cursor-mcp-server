@@ -563,7 +563,7 @@ cursor-mcp-server/
 1. 查看本文档的 [快速故障排除](#-快速故障排除) 部分
 2. 运行测试：`node test-server.js`
 3. 查看 [README.md](README.md) 中的完整故障排除部分
-4. 搜索 [GitHub Issues](https://github.com/YOUR_USERNAME/cursor-mcp-server/issues)
+4. 搜索 [GitHub Issues](https://github.com/yuxuangezhu/cursor-mcp-server/issues)
 
 ### 🎯 成功检查清单
 

@@ -14,7 +14,7 @@
     "model-context-protocol",
     "ide"
   ],
-  "author": "",
+  "author": "yuxuan",
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.29.0",
